@@ -21,12 +21,10 @@ From the repository root, edit `daily-exercises/day-26/index.html`, `style.css`,
 
 ## Explain your own work
 
-- Fictional activity and own element IDs: TODO
-- Why read the current `.value` inside the handler? TODO
-- Trace using your own names: `submit → preventDefault → trim → decision → textContent`: TODO
-- One issue/repair/retest, or honest no-issue finding: TODO
-
-## Ready for review
+- Fictional activity and own element IDs:  Meaning of life, used provided
+- Why read the current `.value` inside the handler? To trim
+- Trace using your own names: `submit → preventDefault → trim → decision → textContent`: User clicks submit, stops browsers default behavior, strips leading and ending space, decision is the Boolean, text injects the text value entered
+- One issue/repair/retest, or honest no-issue finding:Ready for review  No issue
 
 - [ ] Required behavior works in this day's own page.
 - [ ] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.

@@ -21,12 +21,12 @@ From the repository root, edit `daily-exercises/day-27/index.html`, `style.css`,
 
 ## Explain your own work
 
-- Your starting three titles: TODO
-- Observed starting `.length` and index `0` value: TODO
-- Fourth title added with `.push()` and observed new length: TODO
-- Explain how an array string becomes a DOM list item: TODO
-- Explain why the clear operation is before the loop: TODO
-- Repeat-render observation and any issue/repair: TODO
+- Your starting three titles: Reading, Music, Garden
+- Observed starting `.length` and index `0` value: leaves blank bullet
+- Fourth title added with `.push()` and observed new length:`Drawing Studio`creates 4th
+- Explain how an array string becomes a DOM list item: `const activityList = document.querySelector("#activity-list");`
+- Explain why the clear operation is before the loop: resets everything
+- Repeat-render observation and any issue/repair: None
 
 ## Ready for review
 
